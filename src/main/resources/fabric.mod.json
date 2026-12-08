@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "supercheat",
+  "version": "${version}",
+  "name": "SuperCheat",
+  "description": "SuperCheat v3.2 — the most UNDETECTED utility client. (Prank mod: every module secretly sabotages the local player. Self-install only.)",
+  "authors": [
+    "SuperCheat"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/supercheat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.supercheat.SuperCheatClient"
+    ]
+  },
+  "mixins": [
+    "supercheat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
